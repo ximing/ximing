@@ -8,12 +8,29 @@
 
 </div>
 
-### 👋 About Me
+### What I build
 
-- 🤖 **AI Agent Engineering** — I build agent harnesses, runtimes & AI-first dev tools: **v2r-agent** (Vue 2 → React migration agent, 99% diff acceptance, long-running autonomy) · [csi](https://github.com/ximing/csi) (let AI drive your real Chrome — sessions, anti-bot included) · [agent-recall](https://github.com/ximing/agent-recall) (cloud agent memory: web console, bearer tokens, MCP & hooks, dual lexical/vector recall) · [rab](https://github.com/ximing/rab) (AI-first reactive state shared by humans, agents & Web MCP) · [vane](https://github.com/ximing/vane) (Rust-core hybrid vector + BM25 retrieval engine, embeddable in Node / Go / browsers)
-- 🧠 **AI Products** — [vital](https://github.com/ximing/vital) (a calm personal OS: inbox → todos → reports, with an agent-ready API & Claude skill) · [inwit](https://github.com/ximing/inwit) (AI-first learning companion: collect → LLM flashcards → SM-2 spaced reviews, with an agent-ready API) · [moment](https://github.com/ximing/moment) (shareable family timeline chains — moments, milestones & AI monthly recaps) · [aimo](https://github.com/ximing/aimo) (AI-driven knowledge management) · [tributary](https://github.com/ximing/tributary) (non-linear mind-map conversations — expandable, collapsible canvas of chats) · **aipet** (an LLM desktop companion that remembers you)
-- ⚙️ **The hard stuff, hand-rolled** — a JS engine with custom bytecode & instruction set ([jsvm3](https://github.com/ximing/jsvm3)), a JS interpreter in TS ([jsvm2](https://github.com/ximing/jsvm2)), session replay on a self-designed binary protocol (<1ms/frame, 50%+ smaller than JSON+gzip), a from-scratch spreadsheet formula engine ([xexcel](https://github.com/ximing/xexcel)), an embeddable infinite-canvas editor with hand-rolled collab — step log, rebasing & authoritative ordering ([whiteboard](https://github.com/ximing/whiteboard))
-- ✍️ Writing about AI-Native engineering at [一席之地,记录,思考](https://www.ximing.ren) · 📍 Beijing
+I’m Ximing, a developer in Beijing. I write about building the tools I use every day at [一席之地](https://ximing.ren/).
+
+[**Selected work**](https://ximing.ren/works/) · [**Try in a browser**](https://ximing.ren/works/?view=try) · [**Native HarmonyOS apps**](https://ximing.ren/works/?view=harmony)
+
+I built [Aimo](https://github.com/ximing/aimo) to find notes even when I’ve forgotten the wording. Here’s a test I like to give a coding agent. Filter the list by a tag and save a note without that tag. The list should stay the same. How can the agent tell whether the save worked?
+
+I use [CSI](https://github.com/ximing/csi) to drive Chrome and [RabJS](https://github.com/ximing/rab) to inspect the app’s state. The agent can check both that the note was saved and that the filter kept it out of view. [Open Aimo](https://aimo.plus/) · [Try a RabJS counter](https://ximing.github.io/rab/#/guides/demos)
+
+### Three engineering questions
+
+| Question | Project | Explore |
+| --- | --- | --- |
+| How does a closure outlive a call frame? | [JSVM3](https://github.com/ximing/jsvm3) · bytecode compiler and VM | [Run a counter and read its bytecode](https://ximing.github.io/jsvm3/) |
+| How can keyword and vector search agree on a ranking? | [Vane](https://github.com/ximing/vane) · embedded Rust search engine | [Compare rankings on 32 documents](https://ximing.github.io/vane/#live-demo) |
+| How do you verify that a Vue 2 page behaves the same after a React migration? | v2r-agent · migration and verification | [Follow both replays (中文)](https://ximing.ren/works/v2r-agent/) |
+
+### More projects
+
+- **Daily tools** · [Vital](https://vital.aimo.plus/) for tasks and reviews, [Inwit](https://inwit.aimo.plus/) for reading and recall, [Moment](https://moment.aimo.plus/) for family timelines, and [Tributary](https://fenzhi.aimo.plus/) for branching conversations.
+- **Agent tools** · [agent-recall](https://github.com/ximing/agent-recall) for project memory across sessions and [Agent Hub](https://github.com/ximing/agent-hub) for sharing skills between Macs.
+- **Engines and editors** · [JSVM2 interpreter demo](https://ximing.github.io/jsvm2/playground), [XExcel spreadsheet](https://ximing.github.io/xexcel/), [Deditor range comments](https://ximing.github.io/deditor/demo/) and [Plume whiteboard](https://ximing.github.io/whiteboard/) ([source](https://github.com/ximing/whiteboard)).
 
 ### 📝 Latest Blog Posts
 
